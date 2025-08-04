@@ -1,0 +1,15 @@
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\bin\Debug\net9.0\FinanceApp.exe
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\bin\Debug\net9.0\FinanceApp.deps.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\bin\Debug\net9.0\FinanceApp.runtimeconfig.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\bin\Debug\net9.0\FinanceApp.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\bin\Debug\net9.0\FinanceApp.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\FinanceApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\FinanceApp.AssemblyInfoInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\FinanceApp.AssemblyInfo.cs
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\FinanceApp.csproj.CoreCompileInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\FinanceApp.sourcelink.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\FinanceApp.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\refint\FinanceApp.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\FinanceApp.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\FinanceApp.genruntimeconfig.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\FinanceApp\obj\Debug\net9.0\ref\FinanceApp.dll
