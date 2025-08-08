@@ -1,0 +1,15 @@
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\healthcare_system.GeneratedMSBuildEditorConfig.editorconfig
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\healthcare_system.AssemblyInfoInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\healthcare_system.AssemblyInfo.cs
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\healthcare_system.csproj.CoreCompileInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\healthcare_system.sourcelink.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\bin\Debug\net9.0\healthcare_system.exe
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\bin\Debug\net9.0\healthcare_system.deps.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\bin\Debug\net9.0\healthcare_system.runtimeconfig.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\bin\Debug\net9.0\healthcare_system.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\bin\Debug\net9.0\healthcare_system.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\healthcare_system.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\refint\healthcare_system.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\healthcare_system.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\healthcare_system.genruntimeconfig.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\healthcare_system\obj\Debug\net9.0\ref\healthcare_system.dll
