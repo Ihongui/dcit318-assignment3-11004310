@@ -1,0 +1,15 @@
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\bin\Debug\net9.0\Warehouse.exe
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\bin\Debug\net9.0\Warehouse.deps.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\bin\Debug\net9.0\Warehouse.runtimeconfig.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\bin\Debug\net9.0\Warehouse.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\bin\Debug\net9.0\Warehouse.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\Warehouse.GeneratedMSBuildEditorConfig.editorconfig
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\Warehouse.AssemblyInfoInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\Warehouse.AssemblyInfo.cs
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\Warehouse.csproj.CoreCompileInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\Warehouse.sourcelink.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\Warehouse.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\refint\Warehouse.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\Warehouse.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\Warehouse.genruntimeconfig.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\Warehouse\obj\Debug\net9.0\ref\Warehouse.dll

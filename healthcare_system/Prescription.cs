@@ -1,5 +1,4 @@
 using System;
-
 public class Prescription
 {
     public int Id { get; }
