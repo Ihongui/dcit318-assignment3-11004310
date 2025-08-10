@@ -1,0 +1,15 @@
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\StudentApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\StudentApp.AssemblyInfoInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\StudentApp.AssemblyInfo.cs
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\StudentApp.csproj.CoreCompileInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\StudentApp.sourcelink.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\bin\Debug\net9.0\StudentApp.exe
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\bin\Debug\net9.0\StudentApp.deps.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\bin\Debug\net9.0\StudentApp.runtimeconfig.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\bin\Debug\net9.0\StudentApp.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\bin\Debug\net9.0\StudentApp.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\StudentApp.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\refint\StudentApp.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\StudentApp.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\StudentApp.genruntimeconfig.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\StudentApp\obj\Debug\net9.0\ref\StudentApp.dll

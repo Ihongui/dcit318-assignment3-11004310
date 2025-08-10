@@ -1,0 +1,6 @@
+Fabrice Ihongui (ID: 11004310): Score = 84, Grade = A
+Brunella Queen (ID: 11045232): Score = 76, Grade = B
+Naa Shilda Addo (ID: 10120045): Score = 90, Grade = A
+Grant Boateng (ID: 11025421): Score = 59, Grade = D
+Samuel Frinpomg (ID: 11354514): Score = 42, Grade = F
+Joseph Addo (ID: 10164658): Score = 50, Grade = D
