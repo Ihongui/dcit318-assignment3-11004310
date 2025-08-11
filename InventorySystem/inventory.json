@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 1,
+    "Name": "Laptop",
+    "Quantity": 5,
+    "DateAdded": "2025-08-11T00:48:26.6151756+00:00"
+  },
+  {
+    "Id": 2,
+    "Name": "Mouse",
+    "Quantity": 20,
+    "DateAdded": "2025-08-11T00:48:26.6237562+00:00"
+  },
+  {
+    "Id": 3,
+    "Name": "Keyboard",
+    "Quantity": 15,
+    "DateAdded": "2025-08-11T00:48:26.623761+00:00"
+  },
+  {
+    "Id": 4,
+    "Name": "Monitor",
+    "Quantity": 7,
+    "DateAdded": "2025-08-11T00:48:26.6237614+00:00"
+  },
+  {
+    "Id": 5,
+    "Name": "Printer",
+    "Quantity": 3,
+    "DateAdded": "2025-08-11T00:48:26.6237617+00:00"
+  },
+  {
+    "Id": 6,
+    "Name": "Mouse Pad",
+    "Quantity": 10,
+    "DateAdded": "2025-08-11T00:48:26.6237811+00:00"
+  },
+  {
+    "Id": 7,
+    "Name": "USB Cable",
+    "Quantity": 25,
+    "DateAdded": "2025-08-11T00:48:26.6237814+00:00"
+  },
+  {
+    "Id": 8,
+    "Name": "HDMI Cable",
+    "Quantity": 12,
+    "DateAdded": "2025-08-11T00:48:26.6237816+00:00"
+  }
+]

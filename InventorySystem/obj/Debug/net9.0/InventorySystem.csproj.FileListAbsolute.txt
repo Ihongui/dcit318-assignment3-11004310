@@ -1,0 +1,15 @@
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\bin\Debug\net9.0\InventorySystem.exe
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\bin\Debug\net9.0\InventorySystem.deps.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\bin\Debug\net9.0\InventorySystem.runtimeconfig.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\bin\Debug\net9.0\InventorySystem.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\bin\Debug\net9.0\InventorySystem.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\InventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\InventorySystem.AssemblyInfoInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\InventorySystem.AssemblyInfo.cs
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\InventorySystem.csproj.CoreCompileInputs.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\InventorySystem.sourcelink.json
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\InventorySystem.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\refint\InventorySystem.dll
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\InventorySystem.pdb
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\InventorySystem.genruntimeconfig.cache
+D:\level 300 s2\DCIT318\Assignment\dcit318-assignment3-11004310\InventorySystem\obj\Debug\net9.0\ref\InventorySystem.dll
